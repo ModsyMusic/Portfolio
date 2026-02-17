@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё Портфолио</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <div class="animated-bg">
+        <div class="particles"></div>
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Хедер с блюром -->
+    <header class="page-header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">Моё портфолио</div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#portfolio">Проекты</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+                <button id="themeToggle" class="theme-toggle" type="button">
+                    <span class="theme-toggle-dot"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Привет! Я программист-фрилансер
+                </h1>
+                <p class="hero-subtitle">Пишу код делаю сайты и приложения. Работаю удаленно без лишнего официоза</p>
+                <a href="#portfolio" class="btn-primary btn-glow">
+                    <span>Посмотреть работы</span>
+                    <div class="btn-shine"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- О себе -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Я оч крут и пишу на Java Rust люблю фронт и всякие прикольные штуки в вебе</p>
+                    <p>Беру задачи по вебу и сложным приложениям. Делаю так чтобы не стыдно было показать друзьям</p>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-pill">JavaScript</span>
+                    <span class="tech-pill">TypeScript</span>
+                    <span class="tech-pill">React</span>
+                    <span class="tech-pill">Node.js</span>
+                    <span class="tech-pill">HTML</span>
+                    <span class="tech-pill">CSS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Мои проекты</h2>
+            <div class="portfolio-grid">
+                
+                <!-- Проект 1 -->
+                <div class="portfolio-item tilt-card">
+                    <div class="portfolio-image">
+                        <div class="image-overlay"></div>
+                        <div class="placeholder-image">Проект 1</div>
+                        <div class="portfolio-badge">Новое</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Веб-приложение для управления задачами</h3>
+                        <div class="project-details">
+                            <div class="detail-section">
+                                <h4>Задача:</h4>
+                                <p>Нужен был простой таск-менеджер для команды</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Что сделал:</h4>
+                                <p>Написал на React + Node.js добавил авторизацию фильтры и поиск</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Результат:</h4>
+                                <p>Приложение работает команда использует каждый день. Код чистый легко расширять</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Что вынес:</h4>
+                                <p>Важно сразу продумать структуру данных потом переделывать дороже</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Проект 2 -->
+                <div class="portfolio-item tilt-card">
+                    <div class="portfolio-image">
+                        <div class="image-overlay"></div>
+                        <div class="placeholder-image">Проект 2</div>
+                        <div class="portfolio-badge">Популярное</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>API для мобильного приложения</h3>
+                        <div class="project-details">
+                            <div class="detail-section">
+                                <h4>Задача:</h4>
+                                <p>Нужен был REST API для iOS приложения с базой пользователей</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Что сделал:</h4>
+                                <p>Поднял Express сервер настроил MongoDB сделал эндпоинты для регистрации авторизации и работы с данными</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Результат:</h4>
+                                <p>API работает стабильно обрабатывает запросы быстро. Документация есть легко подключать</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Что вынес:</h4>
+                                <p>Валидация данных на бэкенде критична клиент может прислать что угодно</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Проект 3 -->
+                <div class="portfolio-item tilt-card">
+                    <div class="portfolio-image">
+                        <div class="image-overlay"></div>
+                        <div class="placeholder-image">Проект 3</div>
+                        <div class="portfolio-badge">Топ</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Лендинг с анимациями</h3>
+                        <div class="project-details">
+                            <div class="detail-section">
+                                <h4>Задача:</h4>
+                                <p>Сделать быстрый лендинг для стартапа с современным дизайном</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Что сделал:</h4>
+                                <p>Верстка на чистом HTML/CSS/JS добавил плавные анимации адаптивку оптимизировал под скорость</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Результат:</h4>
+                                <p>Сайт грузится быстро выглядит современно. Клиент доволен используют для промо</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Что вынес:</h4>
+                                <p>Не перегружай анимациями лучше меньше но плавно и по делу</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивные элементы -->
+    <section id="interactive" class="interactive">
+        <div class="container">
+            <h2 class="section-title">Полезные материалы</h2>
+            <div class="interactive-grid">
+                <div class="interactive-item">
+                    <h3>Квиз: Что тебе нужно?</h3>
+                    <p>Ответь на пару вопросов подскажу что лучше заказать для твоего проекта</p>
+                    <button class="btn-secondary" onclick="openQuiz()"><span>Пройти квиз</span></button>
+                </div>
+                <div class="interactive-item">
+                    <h3>Чек-лист: Готов ли код к продакшену?</h3>
+                    <p>Проверь свой проект перед деплоем не забудь про важные моменты</p>
+                    <button class="btn-secondary" onclick="openChecklist()"><span>Открыть чек-лист</span></button>
+                </div>
+                <div class="interactive-item">
+                    <h3>Гайд: Как описать задачу программисту</h3>
+                    <p>Короткая инструкция что указать в ТЗ чтобы разработчик понял с первого раза</p>
+                    <button class="btn-secondary" onclick="openGuide()"><span>Скачать гайд</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Как связаться</h2>
+            <div class="contacts-content">
+                <div class="contact-item">
+                    <h3>Telegram</h3>
+                    <p>@themodsy</p>
+                </div>
+                <div class="contact-item">
+                    <h3>GitHub</h3>
+                    <p>github.com/ModsyMusic</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p>studio@modsy.ru</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Discord</h3>
+                    <p>themodsy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Александр Мелкуашвили. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <!-- Квиз -->
+    <div id="quizModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('quizModal')">&times;</span>
+            <h2>Квиз: Что тебе нужно?</h2>
+            <div id="quizContent">
+                <div class="quiz-question">
+                    <h3>Вопрос 1: Что нужно сделать?</h3>
+                    <label><input type="radio" name="budget" value="small"> Лендинг или простой сайт</label>
+                    <label><input type="radio" name="budget" value="medium"> Веб-приложение с функционалом</label>
+                    <label><input type="radio" name="budget" value="large"> Сложный проект fullstack API интеграции</label>
+                </div>
+                <div class="quiz-question">
+                    <h3>Вопрос 2: Что нужно разработать?</h3>
+                    <label><input type="checkbox" name="services" value="design"> Фронтенд верстка React/Vue</label>
+                    <label><input type="checkbox" name="services" value="content"> Бэкенд API серверная логика</label>
+                    <label><input type="checkbox" name="services" value="development"> Полный цикл fullstack</label>
+                </div>
+                <button class="btn-primary" onclick="submitQuiz()"><span>Получить результат</span><div class="btn-shine"></div></button>
+                <div id="quizResult" class="quiz-result"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Чек-лист -->
+    <div id="checklistModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('checklistModal')">&times;</span>
+            <h2>Чек-лист: Готов ли код к продакшену?</h2>
+            <div class="checklist">
+                <label class="checklist-item">
+                    <input type="checkbox" onchange="updateChecklist()">
+                    <span>Код работает без ошибок в консоли</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" onchange="updateChecklist()">
+                    <span>Все зависимости в package.json актуальны</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" onchange="updateChecklist()">
+                    <span>Есть обработка ошибок и валидация данных</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" onchange="updateChecklist()">
+                    <span>Сайт адаптивный и работает на мобильных</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" onchange="updateChecklist()">
+                    <span>Оптимизированы изображения и минифицирован код</span>
+                </label>
+            </div>
+            <div id="checklistProgress" class="progress-bar">
+                <div class="progress-fill" style="width: 0%"></div>
+            </div>
+            <p id="checklistStatus">Отмечено: 0 из 5</p>
+        </div>
+    </div>
+
+    <!-- Мини-гайд -->
+    <div id="guideModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('guideModal')">&times;</span>
+            <h2>Гайд: Как описать задачу программисту</h2>
+            <div class="guide-content">
+                <div class="guide-step">
+                    <h3>Шаг 1: Что нужно сделать</h3>
+                    <p>Опиши задачу простыми словами что должно получиться в итоге как это будет работать</p>
+                </div>
+                <div class="guide-step">
+                    <h3>Шаг 2: Технологии</h3>
+                    <p>Укажи стек если есть предпочтения React Vue Node.js и т.д. Если не знаешь напиши на твое усмотрение</p>
+                </div>
+                <div class="guide-step">
+                    <h3>Шаг 3: Примеры и референсы</h3>
+                    <p>Пришли ссылки на похожие сайты или скриншоты так проще понять что ты хочешь</p>
+                </div>
+                <div class="guide-step">
+                    <h3>Шаг 4: Сроки и бюджет</h3>
+                    <p>Когда нужно сдать и сколько готов платить. Будь реалистом хороший код требует времени</p>
+                </div>
+                <div class="guide-step">
+                    <h3>Шаг 5: Дополнительно</h3>
+                    <p>Нужна ли адаптивка авторизация админка интеграции с API все важные детали сразу</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
